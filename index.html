@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza Delivery App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>Pizza Delivery</h1>
+
+    <div class="card">
+        <h2>Select Size</h2>
+        <select id="size" onchange="updateTotal()">
+            <option value="100">Small - ₹100</option>
+            <option value="150">Medium - ₹150</option>
+            <option value="200">Large - ₹200</option>
+        </select>
+    </div>
+
+    <div class="card">
+        <h2>Choose Toppings</h2>
+        <label><input type="checkbox" value="20" onchange="updateTotal()"> Extra Cheese (+₹20)</label>
+        <label><input type="checkbox" value="30" onchange="updateTotal()"> Pepperoni (+₹30)</label>
+        <label><input type="checkbox" value="25" onchange="updateTotal()"> Mushrooms (+₹25)</label>
+        <label><input type="checkbox" value="15" onchange="updateTotal()"> Olives (+₹15)</label>
+    </div>
+
+    <div class="summary">
+        <h2>Total: ₹<span id="total">100</span></h2>
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
